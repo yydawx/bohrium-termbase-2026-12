@@ -1,0 +1,116 @@
+{
+  "library_version": "0.9",
+  "terms": [
+    {
+      "term_id": "T01",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径不超过约 2 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [],
+      "evidence_ids": [
+        "E01",
+        "E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T02",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径约 2–50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [
+        "中孔"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T03",
+      "zh": "大孔",
+      "en": "macropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径超过约 50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [
+        "宏孔"
+      ],
+      "evidence_ids": [
+        "E05",
+        "E06"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T04",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法。",
+      "aliases": [
+        "比表面"
+      ],
+      "evidence_ids": [
+        "E07"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T05",
+      "zh": "孔容",
+      "en": "pore volume",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "多孔材料中孔的体积。",
+      "usage_boundary": "气体吸附法估算。",
+      "aliases": [
+        "孔体积"
+      ],
+      "evidence_ids": [
+        "E08",
+        "E09"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T06",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "各级孔径按数量或体积计算的分布。",
+      "usage_boundary": "气体吸附法。",
+      "aliases": [],
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T07",
+      "zh": "中孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径 2-50 nm 的孔。",
+      "usage_boundary": "",
+      "aliases": [],
+      "evidence_ids": [
+        "E12"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    }
+  ]
+}

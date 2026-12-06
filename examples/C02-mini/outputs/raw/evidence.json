@@ -1,0 +1,34 @@
+{
+  "evidence": [
+    {
+      "evidence_id": "E-TB-mesopore-S01-S01-E01",
+      "term_id": "TB-mesopore",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-mesopore-S04-S04-E02",
+      "term_id": "TB-mesopore",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-specific-surface-area-S02-S02-E01",
+      "term_id": "TB-specific-surface-area",
+      "source_id": "S02",
+      "excerpt_id": "S02-E01",
+      "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+      "locator": "第3章 术语和定义",
+      "support_type": "bilingual_mapping",
+      "concept_note": "同一原文同时出现中英文表达"
+    }
+  ]
+}

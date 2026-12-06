@@ -1,0 +1,134 @@
+{
+  "evidence": [
+    {
+      "evidence_id": "E-TB-micropore-S01-S01-E01",
+      "term_id": "TB-micropore",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-micropore-S04-S04-E02",
+      "term_id": "TB-micropore",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-mesopore-S01-S01-E01",
+      "term_id": "TB-mesopore",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-mesopore-S04-S04-E02",
+      "term_id": "TB-mesopore",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-macropore-S01-S01-E01",
+      "term_id": "TB-macropore",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-macropore-S04-S04-E02",
+      "term_id": "TB-macropore",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-specific-surface-area-S01-S01-E02",
+      "term_id": "TB-specific-surface-area",
+      "source_id": "S01",
+      "excerpt_id": "S01-E02",
+      "quote": "The specific surface area (as) refers to unit mass of adsorbent.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-specific-surface-area-S02-S02-E01",
+      "term_id": "TB-specific-surface-area",
+      "source_id": "S02",
+      "excerpt_id": "S02-E01",
+      "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+      "locator": "第3章 术语和定义（比表面积）",
+      "support_type": "bilingual_mapping",
+      "concept_note": "同一原文同时出现中英文表达"
+    },
+    {
+      "evidence_id": "E-TB-pore-volume-S01-S01-E03",
+      "term_id": "TB-pore-volume",
+      "source_id": "S01",
+      "excerpt_id": "S01-E03",
+      "quote": "The pore volume, Vp, is then derived from the amount of vapour adsorbed at a relative pressure close to unity (e.g., p/p0 = 0.95), by assuming that the pores are filled with the adsorbate in the bulk liquid state, (i.e., by applying the Gurvich rule).",
+      "locator": "Section 7.1, p. 1066",
+      "support_type": "definition",
+      "concept_note": "原文含定义/分类表述"
+    },
+    {
+      "evidence_id": "E-TB-pore-volume-S05-S05-E02",
+      "term_id": "TB-pore-volume",
+      "source_id": "S05",
+      "excerpt_id": "S05-E02",
+      "quote": "平常得到的总孔容通常是取相对压力为0.99左右时氮气吸附量的冷凝值。",
+      "locator": "六类吸附等温线类型及解读 / 高压段",
+      "support_type": "term_usage",
+      "concept_note": "原文直接出现"
+    },
+    {
+      "evidence_id": "E-TB-pore-size-distribution-S01-S01-E06",
+      "term_id": "TB-pore-size-distribution",
+      "source_id": "S01",
+      "excerpt_id": "S01-E06",
+      "quote": "to discuss the advantages and limitations of using physisorption techniques for studying solid surfaces and pore structures with particular reference to the assessment of surface area and pore size distribution.",
+      "locator": "Section 1, p. 1052",
+      "support_type": "term_usage",
+      "concept_note": "原文直接出现"
+    },
+    {
+      "evidence_id": "E-TB-pore-size-distribution-S03-S03-E01",
+      "term_id": "TB-pore-size-distribution",
+      "source_id": "S03",
+      "excerpt_id": "S03-E01",
+      "quote": "本部分规定了一种采用气体吸附法测定孔隙率和孔径分布的方法，用于比较性的而非绝对意义上的测试。",
+      "locator": "范围",
+      "support_type": "term_usage",
+      "concept_note": "原文直接出现"
+    },
+    {
+      "evidence_id": "E-TB-pore-size-distribution-S04-S04-E01",
+      "term_id": "TB-pore-size-distribution",
+      "source_id": "S04",
+      "excerpt_id": "S04-E01",
+      "quote": "孔径分布（pore size distribution）是指材料中存在的各级孔径按数量或体积计算的百分率。",
+      "locator": "定义段",
+      "support_type": "bilingual_mapping",
+      "concept_note": "同一原文同时出现中英文表达"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "library_version": "1.0.0",
+  "terms": [
+    {
+      "term_id": "T07",
+      "zh": "中孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径 2-50 nm 的孔。",
+      "usage_boundary": "",
+      "aliases": [],
+      "evidence_ids": [
+        "E12"
+      ],
+      "status": "pending",
+      "status_reason": "collected 条目没有定义类或中英对照证据；与 T02 重复（mesopore），建议合并"
+    }
+  ]
+}

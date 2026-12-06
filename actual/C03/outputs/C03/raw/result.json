@@ -1,0 +1,27 @@
+{
+  "case_id": "C03",
+  "mode": "maintain",
+  "status": "ok",
+  "outputs": {
+    "terms": "terms.json",
+    "pending": "pending.json",
+    "sources": "sources.json",
+    "evidence": "evidence.json",
+    "changes": "changes.json",
+    "run-log": "run-log.json",
+    "summary.md": "summary.md"
+  },
+  "counts": {
+    "terms": 7,
+    "collected": 7,
+    "pending": 0,
+    "sources": 6,
+    "evidence": 14,
+    "changes": 6
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  }
+}

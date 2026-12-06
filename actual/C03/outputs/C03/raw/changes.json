@@ -1,0 +1,187 @@
+{
+  "changes": [
+    {
+      "change_id": "CH-R01",
+      "type": "merge",
+      "target_term_id": "T02",
+      "merged_from": [
+        "T07"
+      ],
+      "before": {
+        "term_id": "T02",
+        "zh": "介孔",
+        "en": "mesopore",
+        "definition": "孔径约 2–50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "中孔"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T02",
+        "zh": "介孔",
+        "en": "mesopore",
+        "definition": "孔径约 2–50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "中孔",
+          "mesopore"
+        ],
+        "status": "collected"
+      },
+      "reason": "T07 中孔与 T02 介孔是同一概念的不同中文写法；合并保留 T02，T07 的旧 ID 记入 merged_from。",
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E12"
+      ]
+    },
+    {
+      "change_id": "CH-R02",
+      "type": "revise",
+      "target_term_id": "T05",
+      "before": {
+        "term_id": "T05",
+        "zh": "孔容",
+        "en": "pore volume",
+        "definition": "多孔材料中孔的体积。",
+        "usage_boundary": "气体吸附法估算。",
+        "aliases": [
+          "孔体积"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T05",
+        "zh": "孔容",
+        "en": "pore volume",
+        "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+        "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。",
+        "aliases": [
+          "孔体积"
+        ],
+        "status": "collected"
+      },
+      "reason": "补全孔容的使用边界：气体吸附法取 p/p0≈0.99 的冷凝量估算总孔容；不等同于孔隙率。",
+      "evidence_ids": [
+        "E08",
+        "E09"
+      ]
+    },
+    {
+      "change_id": "CH-R03",
+      "type": "revise",
+      "target_term_id": "T03",
+      "before": {
+        "term_id": "T03",
+        "zh": "大孔",
+        "en": "macropore",
+        "definition": "孔径超过约 50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "宏孔"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T03",
+        "zh": "大孔",
+        "en": "macropore",
+        "definition": "孔径超过约 50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。",
+        "aliases": [
+          "宏孔"
+        ],
+        "status": "collected"
+      },
+      "reason": "核对孔宽边界：50 nm 为 IUPAC 约定值，实际分类受吸附质、温度与材料体系影响，不作为绝对物理边界。",
+      "evidence_ids": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "change_id": "CH-R04",
+      "type": "add",
+      "target_term_id": "T08",
+      "before": {},
+      "after": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "reason": "新增回滞环条目；英文定义用 IUPAC 2015 第 4.3.1 节，中文用法用 S05 转载节选。",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ]
+    },
+    {
+      "change_id": "CH-R05",
+      "type": "revise",
+      "target_term_id": "T06",
+      "before": {
+        "term_id": "T06",
+        "zh": "孔径分布",
+        "en": "pore size distribution",
+        "definition": "各级孔径按数量或体积计算的分布。",
+        "usage_boundary": "气体吸附法。",
+        "aliases": [],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T06",
+        "zh": "孔径分布",
+        "en": "pore size distribution",
+        "definition": "各级孔径按数量或体积计算的分布。",
+        "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比；国标方法为比较性而非绝对测量。",
+        "aliases": [],
+        "status": "collected"
+      },
+      "reason": "核对孔径分布：S03 的国标范围表述只说明方法适用性，S04 的词条给出中英对照定义；两者互补、不重复。",
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "change_id": "CH-R06",
+      "type": "revise",
+      "target_term_id": "T08",
+      "before": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。中文用法来源为转载节选（S05），概念定义以 IUPAC 2015（S01）为准。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "reason": "处理同一论文不同入口并说明未取得全文的影响：S05 为网易号转载页，S06 是页面标注的原始发布入口；两者同一材料，仅以 S05 摘录计数，S06 不产生证据。中文用法来自转载节选，未取得原始全文；概念定义以 S01 的 IUPAC 原文为准。",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "target_term_count": 6,
+  "concepts": [
+    {
+      "concept_id": "K01",
+      "zh": "微孔",
+      "en": "micropore",
+      "aliases": [],
+      "definition": "孔径不超过约 2 nm 的孔。",
+      "usage_boundary": "按 IUPAC 1985/2015 孔径分类；适用于气体吸附表征；不把‘微孔’与微孔体积（micropore volume）混用。"
+    },
+    {
+      "concept_id": "K02",
+      "zh": "介孔",
+      "en": "mesopore",
+      "aliases": [
+        "中孔"
+      ],
+      "definition": "孔径约介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；介孔分析常用 BJH 模型；‘中孔’仅作别名，不另立概念。"
+    },
+    {
+      "concept_id": "K03",
+      "zh": "大孔",
+      "en": "macropore",
+      "aliases": [
+        "宏孔"
+      ],
+      "definition": "孔径超过约 50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。"
+    },
+    {
+      "concept_id": "K04",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "aliases": [
+        "比表面"
+      ],
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法；区分外表面积与吸附质可进入孔的内表面积；不把几何表面积等同于 BET 比表面积。"
+    },
+    {
+      "concept_id": "K05",
+      "zh": "孔容",
+      "en": "pore volume",
+      "aliases": [
+        "孔体积",
+        "总孔容"
+      ],
+      "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+      "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。"
+    },
+    {
+      "concept_id": "K06",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "aliases": [],
+      "definition": "材料中各级孔径按数量或体积计算的百分率（分布）。",
+      "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比。"
+    }
+  ]
+}

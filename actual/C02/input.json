@@ -1,0 +1,22 @@
+{
+  "schema_version": "writing25-input@1.0",
+  "case_id": "C02",
+  "mode": "build",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "scope": [
+    "孔尺度与孔径分布",
+    "孔容与表面积",
+    "吸附表征曲线"
+  ],
+  "target_term_count": 6,
+  "visibility": "public",
+  "source_index": "materials/sources.json",
+  "output_directory": "outputs/C02",
+  "existing_library": null,
+  "evidence_file": null,
+  "change_requests": null,
+  "network_policy": "offline_materials_only",
+  "material_version": "1.0.0",
+  "submission_binding": "自建公开任务：多孔材料气体吸附术语库；运行前冻结，不临时换领域。"
+}

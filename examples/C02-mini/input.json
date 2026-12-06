@@ -1,0 +1,19 @@
+{
+  "schema_version": "writing25-input@1.0",
+  "case_id": "C02-mini",
+  "mode": "build",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "scope": [
+    "孔尺度与孔径分布",
+    "孔容与表面积"
+  ],
+  "target_term_count": 2,
+  "source_index": "materials/sources.json",
+  "output_directory": "outputs",
+  "existing_library": null,
+  "evidence_file": null,
+  "change_requests": null,
+  "network_policy": "offline_materials_only",
+  "material_version": "1.0.0"
+}

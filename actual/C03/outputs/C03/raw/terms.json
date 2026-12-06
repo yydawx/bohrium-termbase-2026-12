@@ -1,0 +1,121 @@
+{
+  "library_version": "1.0.0",
+  "terms": [
+    {
+      "term_id": "T01",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径不超过约 2 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [],
+      "evidence_ids": [
+        "E01",
+        "E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T02",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径约 2–50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [
+        "中孔",
+        "mesopore"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E12"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T03",
+      "zh": "大孔",
+      "en": "macropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径超过约 50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。",
+      "aliases": [
+        "宏孔"
+      ],
+      "evidence_ids": [
+        "E05",
+        "E06"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T04",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法。",
+      "aliases": [
+        "比表面"
+      ],
+      "evidence_ids": [
+        "E07"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T05",
+      "zh": "孔容",
+      "en": "pore volume",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+      "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。",
+      "aliases": [
+        "孔体积"
+      ],
+      "evidence_ids": [
+        "E08",
+        "E09"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T06",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "各级孔径按数量或体积计算的分布。",
+      "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比；国标方法为比较性而非绝对测量。",
+      "aliases": [],
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T08",
+      "zh": "回滞环",
+      "en": "hysteresis loop",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+      "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。中文用法来源为转载节选（S05），概念定义以 IUPAC 2015（S01）为准。",
+      "aliases": [
+        "吸附回滞环"
+      ],
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    }
+  ]
+}

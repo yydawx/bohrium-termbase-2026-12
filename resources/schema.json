@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "title": "Bilingual terminology library output contract",
+  "description": "Seven files plus result.json. This schema documents the required fields and cross-reference rules; scripts/termbase.py performs the runtime validation.",
+  "definitions": {
+    "term": {
+      "type": "object",
+      "required": ["term_id", "zh", "en", "subfield", "definition", "usage_boundary", "aliases", "evidence_ids", "status", "status_reason"],
+      "properties": {
+        "term_id": {"type": "string", "minLength": 1},
+        "zh": {"type": "string"},
+        "en": {"type": "string"},
+        "subfield": {"type": "string"},
+        "definition": {"type": "string"},
+        "usage_boundary": {"type": "string"},
+        "aliases": {"type": "array", "items": {"type": "string"}},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "status": {"enum": ["collected", "pending"]},
+        "status_reason": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_id", "title", "language", "excerpts"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "work_id": {"type": "string"},
+        "title": {"type": "string"},
+        "authors": {"type": "string"},
+        "year": {"type": ["integer", "null"]},
+        "language": {"type": "string"},
+        "url": {"type": "string"},
+        "read_scope": {"type": "string"},
+        "relation": {"type": "string"},
+        "notes": {"type": "string"},
+        "excerpts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["excerpt_id", "quote", "locator"],
+            "properties": {
+              "excerpt_id": {"type": "string", "minLength": 1},
+              "quote": {"type": "string", "minLength": 1},
+              "locator": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["evidence_id", "term_id", "source_id", "excerpt_id", "quote", "locator", "support_type", "concept_note"],
+      "properties": {
+        "evidence_id": {"type": "string", "minLength": 1},
+        "term_id": {"type": "string", "minLength": 1},
+        "source_id": {"type": "string", "minLength": 1},
+        "excerpt_id": {"type": "string", "minLength": 1},
+        "quote": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1},
+        "support_type": {"enum": ["term_usage", "definition", "bilingual_mapping"]},
+        "concept_note": {"type": "string"}
+      }
+    },
+    "change": {
+      "type": "object",
+      "required": ["change_id", "type", "reason"],
+      "properties": {
+        "change_id": {"type": "string", "minLength": 1},
+        "type": {"enum": ["create", "merge", "revise", "add", "mark_pending", "verify"]},
+        "target_term_id": {"type": "string"},
+        "merged_from": {"type": "array", "items": {"type": "string"}},
+        "before": {"type": "object"},
+        "after": {"type": "object"},
+        "reason": {"type": "string", "minLength": 1},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "properties": {
+    "terms.json": {
+      "type": "object",
+      "required": ["library_version", "terms"],
+      "properties": {
+        "library_version": {"type": "string"},
+        "terms": {"type": "array", "items": {"$ref": "#/definitions/term"}}
+      }
+    },
+    "pending.json": {
+      "type": "object",
+      "required": ["terms"],
+      "properties": {
+        "terms": {"type": "array", "items": {"$ref": "#/definitions/term"}}
+      }
+    },
+    "sources.json": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "sources": {"type": "array", "items": {"$ref": "#/definitions/source"}}
+      }
+    },
+    "evidence.json": {
+      "type": "object",
+      "required": ["evidence"],
+      "properties": {
+        "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}}
+      }
+    },
+    "changes.json": {
+      "type": "object",
+      "required": ["changes"],
+      "properties": {
+        "changes": {"type": "array", "items": {"$ref": "#/definitions/change"}}
+      }
+    }
+  }
+}

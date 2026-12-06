@@ -1,0 +1,38 @@
+{
+  "library_version": "1.0.0",
+  "terms": [
+    {
+      "term_id": "TB-mesopore",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径约介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；‘中孔’仅作别名。",
+      "aliases": [
+        "中孔"
+      ],
+      "evidence_ids": [
+        "E-TB-mesopore-S01-S01-E01",
+        "E-TB-mesopore-S04-S04-E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-specific-surface-area",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法；区分外表面积与可进入孔的内表面积。",
+      "aliases": [
+        "比表面"
+      ],
+      "evidence_ids": [
+        "E-TB-specific-surface-area-S02-S02-E01"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    }
+  ]
+}

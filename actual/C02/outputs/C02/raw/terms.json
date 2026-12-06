@@ -1,0 +1,105 @@
+{
+  "library_version": "1.0.0",
+  "terms": [
+    {
+      "term_id": "TB-micropore",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径不超过约 2 nm 的孔。",
+      "usage_boundary": "按 IUPAC 1985/2015 孔径分类；适用于气体吸附表征；不把‘微孔’与微孔体积（micropore volume）混用。",
+      "aliases": [],
+      "evidence_ids": [
+        "E-TB-micropore-S01-S01-E01",
+        "E-TB-micropore-S04-S04-E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-mesopore",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径约介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；介孔分析常用 BJH 模型；‘中孔’仅作别名，不另立概念。",
+      "aliases": [
+        "中孔"
+      ],
+      "evidence_ids": [
+        "E-TB-mesopore-S01-S01-E01",
+        "E-TB-mesopore-S04-S04-E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-macropore",
+      "zh": "大孔",
+      "en": "macropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径超过约 50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。",
+      "aliases": [
+        "宏孔"
+      ],
+      "evidence_ids": [
+        "E-TB-macropore-S01-S01-E01",
+        "E-TB-macropore-S04-S04-E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-specific-surface-area",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法；区分外表面积与吸附质可进入孔的内表面积；不把几何表面积等同于 BET 比表面积。",
+      "aliases": [
+        "比表面"
+      ],
+      "evidence_ids": [
+        "E-TB-specific-surface-area-S01-S01-E02",
+        "E-TB-specific-surface-area-S02-S02-E01"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-pore-volume",
+      "zh": "孔容",
+      "en": "pore volume",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+      "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。",
+      "aliases": [
+        "孔体积",
+        "总孔容"
+      ],
+      "evidence_ids": [
+        "E-TB-pore-volume-S01-S01-E03",
+        "E-TB-pore-volume-S05-S05-E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "TB-pore-size-distribution",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "材料中各级孔径按数量或体积计算的百分率（分布）。",
+      "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比。",
+      "aliases": [],
+      "evidence_ids": [
+        "E-TB-pore-size-distribution-S01-S01-E06",
+        "E-TB-pore-size-distribution-S03-S03-E01",
+        "E-TB-pore-size-distribution-S04-S04-E01"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    }
+  ]
+}

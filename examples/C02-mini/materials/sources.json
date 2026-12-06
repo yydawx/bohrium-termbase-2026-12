@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Physisorption of gases (IUPAC Technical Report)",
+      "language": "en",
+      "url": "https://doi.org/10.1515/pac-2014-1117",
+      "read_scope": "Section 2",
+      "excerpts": [
+        {
+          "excerpt_id": "S01-E01",
+          "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+          "locator": "Section 2, p. 1054"
+        }
+      ]
+    },
+    {
+      "source_id": "S02",
+      "title": "GB/T 19587-2017 气体吸附BET法测定固态物质比表面积",
+      "language": "zh",
+      "url": "https://openstd.samr.gov.cn/",
+      "read_scope": "第3章 术语和定义",
+      "excerpts": [
+        {
+          "excerpt_id": "S02-E01",
+          "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+          "locator": "第3章 术语和定义"
+        }
+      ]
+    },
+    {
+      "source_id": "S04",
+      "title": "孔径分布（百科词条）",
+      "language": "zh",
+      "url": "https://baike.baidu.com/item/%E5%AD%94%E5%BE%84%E5%88%86%E5%B8%83/1220498",
+      "read_scope": "定义段",
+      "excerpts": [
+        {
+          "excerpt_id": "S04-E02",
+          "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+          "locator": "定义段（孔径分类）"
+        }
+      ]
+    }
+  ]
+}

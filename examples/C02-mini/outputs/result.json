@@ -1,0 +1,27 @@
+{
+  "case_id": "C02-mini",
+  "mode": "build",
+  "status": "ok",
+  "outputs": {
+    "terms": "terms.json",
+    "pending": "pending.json",
+    "sources": "sources.json",
+    "evidence": "evidence.json",
+    "changes": "changes.json",
+    "run-log": "run-log.json",
+    "summary.md": "summary.md"
+  },
+  "counts": {
+    "terms": 2,
+    "collected": 2,
+    "pending": 0,
+    "sources": 3,
+    "evidence": 3,
+    "changes": 0
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  }
+}
