@@ -56,4 +56,5 @@ python3 scripts/termbase.py validate --dir /tmp/termbase-C03
 
 ## GitHub 链接
 
-`GITHUB_URL.txt` 的第一行是公开仓库链接；创建公开仓库后替换 `OWNER/REPO` 并提交。
+公开仓库：https://github.com/yydawx/bohrium-termbase-2026-12  
+`GITHUB_URL.txt` 的第一行即该链接，第二行指向 `SKILL.md`。

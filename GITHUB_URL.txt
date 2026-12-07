@@ -1,2 +1,2 @@
-https://github.com/OWNER/REPO
-
+https://github.com/yydawx/bohrium-termbase-2026-12
+SKILL.md
