@@ -1,0 +1,606 @@
+{
+  "case_id": "C03",
+  "mode": "maintain",
+  "status": "ok",
+  "outputs": {
+    "terms": "terms.json",
+    "pending": "pending.json",
+    "sources": "sources.json",
+    "evidence": "evidence.json",
+    "changes": "changes.json",
+    "run-log": "run-log.json",
+    "summary.md": "summary.md"
+  },
+  "counts": {
+    "terms": 7,
+    "collected": 7,
+    "pending": 0,
+    "sources": 6,
+    "evidence": 14,
+    "changes": 6
+  },
+  "terms": [
+    {
+      "term_id": "T01",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径不超过约 2 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [],
+      "evidence_ids": [
+        "E01",
+        "E02"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T02",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径约 2–50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类。",
+      "aliases": [
+        "中孔",
+        "mesopore"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E12"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T03",
+      "zh": "大孔",
+      "en": "macropore",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "孔径超过约 50 nm 的孔。",
+      "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。",
+      "aliases": [
+        "宏孔"
+      ],
+      "evidence_ids": [
+        "E05",
+        "E06"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T04",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量固态物质的表面积。",
+      "usage_boundary": "BET 法。",
+      "aliases": [
+        "比表面"
+      ],
+      "evidence_ids": [
+        "E07"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T05",
+      "zh": "孔容",
+      "en": "pore volume",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+      "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。",
+      "aliases": [
+        "孔体积"
+      ],
+      "evidence_ids": [
+        "E08",
+        "E09"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T06",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "各级孔径按数量或体积计算的分布。",
+      "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比；国标方法为比较性而非绝对测量。",
+      "aliases": [],
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    },
+    {
+      "term_id": "T08",
+      "zh": "回滞环",
+      "en": "hysteresis loop",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+      "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。中文用法来源为转载节选（S05），概念定义以 IUPAC 2015（S01）为准。",
+      "aliases": [
+        "吸附回滞环"
+      ],
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ],
+      "status": "collected",
+      "status_reason": ""
+    }
+  ],
+  "pending": [],
+  "sources": [
+    {
+      "source_id": "S01",
+      "work_id": "doi:10.1515/pac-2014-1117",
+      "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+      "authors": "Thommes M., Kaneko K., Neimark A. V., Olivier J. P., Rodriguez-Reinoso F., Rouquerol J., Sing K. S. W.",
+      "year": 2015,
+      "language": "en",
+      "url": "https://doi.org/10.1515/pac-2014-1117",
+      "read_scope": "Section 1; Section 2; Section 4.3; Section 7.1",
+      "excerpts": [
+        {
+          "excerpt_id": "S01-E01",
+          "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+          "locator": "Section 2, p. 1054"
+        },
+        {
+          "excerpt_id": "S01-E02",
+          "quote": "The specific surface area (as) refers to unit mass of adsorbent.",
+          "locator": "Section 2, p. 1054"
+        },
+        {
+          "excerpt_id": "S01-E03",
+          "quote": "The pore volume, Vp, is then derived from the amount of vapour adsorbed at a relative pressure close to unity (e.g., p/p0 = 0.95), by assuming that the pores are filled with the adsorbate in the bulk liquid state, (i.e., by applying the Gurvich rule).",
+          "locator": "Section 7.1, p. 1066"
+        },
+        {
+          "excerpt_id": "S01-E04",
+          "quote": "Adsorption hysteresis arises when the adsorption and desorption curves do not coincide.",
+          "locator": "Section 4.3, p. 1059"
+        },
+        {
+          "excerpt_id": "S01-E05",
+          "quote": "Reproducible, permanent hysteresis loops, which are located in the multilayer range of physisorption isotherms, are generally associated with capillary condensation.",
+          "locator": "Section 4.3.1, p. 1059-1060"
+        },
+        {
+          "excerpt_id": "S01-E06",
+          "quote": "to discuss the advantages and limitations of using physisorption techniques for studying solid surfaces and pore structures with particular reference to the assessment of surface area and pore size distribution.",
+          "locator": "Section 1, p. 1052"
+        }
+      ]
+    },
+    {
+      "source_id": "S02",
+      "work_id": "GB/T 19587-2017",
+      "title": "气体吸附BET法测定固态物质比表面积",
+      "authors": "全国纳米技术标准化技术委员会",
+      "year": 2017,
+      "language": "zh",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0D6A7E8AB9F5F55B7F0920C0EF6E1505",
+      "read_scope": "第3章 术语和定义",
+      "excerpts": [
+        {
+          "excerpt_id": "S02-E01",
+          "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+          "locator": "第3章 术语和定义（比表面积）"
+        }
+      ]
+    },
+    {
+      "source_id": "S03",
+      "work_id": "GB/T 21650.2-2008",
+      "title": "压汞法和气体吸附法测定固体材料孔径分布和孔隙度 第2部分：气体吸附法分析介孔和大孔",
+      "authors": "全国筛网筛分和颗粒分检方法标准化技术委员会",
+      "year": 2008,
+      "language": "zh",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D3AC8B335656E88FF0C0A0E87FA32695",
+      "read_scope": "范围",
+      "excerpts": [
+        {
+          "excerpt_id": "S03-E01",
+          "quote": "本部分规定了一种采用气体吸附法测定孔隙率和孔径分布的方法，用于比较性的而非绝对意义上的测试。",
+          "locator": "范围"
+        }
+      ]
+    },
+    {
+      "source_id": "S04",
+      "work_id": "baike:pore-size-distribution",
+      "title": "孔径分布（百科词条）",
+      "authors": "百度百科",
+      "year": null,
+      "language": "zh",
+      "url": "https://baike.baidu.com/item/%E5%AD%94%E5%BE%84%E5%88%86%E5%B8%83/1220498",
+      "read_scope": "定义段（仅词条正文，未取得引用文献全文）",
+      "excerpts": [
+        {
+          "excerpt_id": "S04-E01",
+          "quote": "孔径分布（pore size distribution）是指材料中存在的各级孔径按数量或体积计算的百分率。",
+          "locator": "定义段"
+        },
+        {
+          "excerpt_id": "S04-E02",
+          "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+          "locator": "定义段（孔径分类）"
+        }
+      ]
+    },
+    {
+      "source_id": "S05",
+      "work_id": "netease:research-notes-20230608",
+      "title": "多孔碳介孔回滞环：BET表面积及孔径分析！",
+      "authors": "科研绝技（页内标注来源：纳米结构材料）",
+      "year": 2023,
+      "language": "zh",
+      "url": "https://www.163.com/dy/article/I6MR98PV0532RM6P.html",
+      "read_scope": "回滞环介绍；六类吸附等温线类型及解读（仅转载节选，未取得原始全文）",
+      "excerpts": [
+        {
+          "excerpt_id": "S05-E01",
+          "quote": "其中回滞环常见于IV型吸附等温线，主要是指吸附量随平衡压力增加时测得的吸附线和压力减小时所测得的脱附线在一定的相对压力范围不重合，分离形成环状。",
+          "locator": "回滞环介绍 / 什么是回滞环？"
+        },
+        {
+          "excerpt_id": "S05-E02",
+          "quote": "平常得到的总孔容通常是取相对压力为0.99左右时氮气吸附量的冷凝值。",
+          "locator": "六类吸附等温线类型及解读 / 高压段"
+        }
+      ]
+    },
+    {
+      "source_id": "S06",
+      "work_id": "same-work-as:S05",
+      "title": "纳米结构材料（S05 的原始发布入口，未取得原始全文）",
+      "authors": "纳米结构材料",
+      "year": null,
+      "language": "zh",
+      "url": "",
+      "read_scope": "仅见转载页标注的来源与链接；未取得原始全文",
+      "excerpts": []
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "term_id": "T01",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "IUPAC 孔径分类（微孔）"
+    },
+    {
+      "evidence_id": "E02",
+      "term_id": "T01",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "term_usage",
+      "concept_note": "中文孔径分类用法"
+    },
+    {
+      "evidence_id": "E03",
+      "term_id": "T02",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "IUPAC 孔径分类（介孔）"
+    },
+    {
+      "evidence_id": "E04",
+      "term_id": "T02",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "term_usage",
+      "concept_note": "中文孔径分类用法"
+    },
+    {
+      "evidence_id": "E05",
+      "term_id": "T03",
+      "source_id": "S01",
+      "excerpt_id": "S01-E01",
+      "quote": "(i) pores with widths exceeding about 50 nm are called macropores; (ii) pores of widths between 2 nm and 50 nm are called mesopores; (iii) pores with widths not exceeding about 2 nm are called micropores.",
+      "locator": "Section 2, p. 1054",
+      "support_type": "definition",
+      "concept_note": "IUPAC 孔径分类（大孔）"
+    },
+    {
+      "evidence_id": "E06",
+      "term_id": "T03",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "term_usage",
+      "concept_note": "中文孔径分类用法"
+    },
+    {
+      "evidence_id": "E07",
+      "term_id": "T04",
+      "source_id": "S02",
+      "excerpt_id": "S02-E01",
+      "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+      "locator": "第3章 术语和定义（比表面积）",
+      "support_type": "bilingual_mapping",
+      "concept_note": "中英对照定义"
+    },
+    {
+      "evidence_id": "E08",
+      "term_id": "T05",
+      "source_id": "S01",
+      "excerpt_id": "S01-E03",
+      "quote": "The pore volume, Vp, is then derived from the amount of vapour adsorbed at a relative pressure close to unity (e.g., p/p0 = 0.95), by assuming that the pores are filled with the adsorbate in the bulk liquid state, (i.e., by applying the Gurvich rule).",
+      "locator": "Section 7.1, p. 1066",
+      "support_type": "definition",
+      "concept_note": "IUPAC 孔容计算"
+    },
+    {
+      "evidence_id": "E09",
+      "term_id": "T05",
+      "source_id": "S05",
+      "excerpt_id": "S05-E02",
+      "quote": "平常得到的总孔容通常是取相对压力为0.99左右时氮气吸附量的冷凝值。",
+      "locator": "六类吸附等温线类型及解读 / 高压段",
+      "support_type": "term_usage",
+      "concept_note": "总孔容的操作性表述"
+    },
+    {
+      "evidence_id": "E10",
+      "term_id": "T06",
+      "source_id": "S04",
+      "excerpt_id": "S04-E01",
+      "quote": "孔径分布（pore size distribution）是指材料中存在的各级孔径按数量或体积计算的百分率。",
+      "locator": "定义段",
+      "support_type": "bilingual_mapping",
+      "concept_note": "中英对照定义"
+    },
+    {
+      "evidence_id": "E11",
+      "term_id": "T06",
+      "source_id": "S03",
+      "excerpt_id": "S03-E01",
+      "quote": "本部分规定了一种采用气体吸附法测定孔隙率和孔径分布的方法，用于比较性的而非绝对意义上的测试。",
+      "locator": "范围",
+      "support_type": "term_usage",
+      "concept_note": "国标方法范围"
+    },
+    {
+      "evidence_id": "E12",
+      "term_id": "T02",
+      "source_id": "S04",
+      "excerpt_id": "S04-E02",
+      "quote": "国际上将孔分为微孔（≤2nm）、介孔（2-50nm）和大孔（≥50nm）。",
+      "locator": "定义段（孔径分类）",
+      "support_type": "term_usage",
+      "concept_note": "中文孔径分类用法"
+    },
+    {
+      "evidence_id": "E13",
+      "term_id": "T08",
+      "source_id": "S01",
+      "excerpt_id": "S01-E05",
+      "quote": "Reproducible, permanent hysteresis loops, which are located in the multilayer range of physisorption isotherms, are generally associated with capillary condensation.",
+      "locator": "Section 4.3.1, p. 1059-1060",
+      "support_type": "definition",
+      "concept_note": "IUPAC 2015 回滞环定义"
+    },
+    {
+      "evidence_id": "E14",
+      "term_id": "T08",
+      "source_id": "S05",
+      "excerpt_id": "S05-E01",
+      "quote": "其中回滞环常见于IV型吸附等温线，主要是指吸附量随平衡压力增加时测得的吸附线和压力减小时所测得的脱附线在一定的相对压力范围不重合，分离形成环状。",
+      "locator": "回滞环介绍 / 什么是回滞环？",
+      "support_type": "term_usage",
+      "concept_note": "中文回滞环用法"
+    }
+  ],
+  "changes": [
+    {
+      "change_id": "CH-R01",
+      "type": "merge",
+      "target_term_id": "T02",
+      "merged_from": [
+        "T07"
+      ],
+      "before": {
+        "term_id": "T02",
+        "zh": "介孔",
+        "en": "mesopore",
+        "definition": "孔径约 2–50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "中孔"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T02",
+        "zh": "介孔",
+        "en": "mesopore",
+        "definition": "孔径约 2–50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "中孔",
+          "mesopore"
+        ],
+        "status": "collected"
+      },
+      "reason": "T07 中孔与 T02 介孔是同一概念的不同中文写法；合并保留 T02，T07 的旧 ID 记入 merged_from。",
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E12"
+      ]
+    },
+    {
+      "change_id": "CH-R02",
+      "type": "revise",
+      "target_term_id": "T05",
+      "before": {
+        "term_id": "T05",
+        "zh": "孔容",
+        "en": "pore volume",
+        "definition": "多孔材料中孔的体积。",
+        "usage_boundary": "气体吸附法估算。",
+        "aliases": [
+          "孔体积"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T05",
+        "zh": "孔容",
+        "en": "pore volume",
+        "definition": "单位质量（或单位体积）多孔材料中孔的体积；气体吸附法中常由接近饱和相对压力下的吸附量换算。",
+        "usage_boundary": "气体吸附法常取 p/p0≈0.99 的冷凝量估算总孔容；有宏孔时需说明方法边界；不等同于孔隙率。",
+        "aliases": [
+          "孔体积"
+        ],
+        "status": "collected"
+      },
+      "reason": "补全孔容的使用边界：气体吸附法取 p/p0≈0.99 的冷凝量估算总孔容；不等同于孔隙率。",
+      "evidence_ids": [
+        "E08",
+        "E09"
+      ]
+    },
+    {
+      "change_id": "CH-R03",
+      "type": "revise",
+      "target_term_id": "T03",
+      "before": {
+        "term_id": "T03",
+        "zh": "大孔",
+        "en": "macropore",
+        "definition": "孔径超过约 50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类。",
+        "aliases": [
+          "宏孔"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T03",
+        "zh": "大孔",
+        "en": "macropore",
+        "definition": "孔径超过约 50 nm 的孔。",
+        "usage_boundary": "按 IUPAC 孔径分类；50 nm 为约定边界，非严格物理分界；大孔常需压汞法补充表征。",
+        "aliases": [
+          "宏孔"
+        ],
+        "status": "collected"
+      },
+      "reason": "核对孔宽边界：50 nm 为 IUPAC 约定值，实际分类受吸附质、温度与材料体系影响，不作为绝对物理边界。",
+      "evidence_ids": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "change_id": "CH-R04",
+      "type": "add",
+      "target_term_id": "T08",
+      "before": {},
+      "after": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "reason": "新增回滞环条目；英文定义用 IUPAC 2015 第 4.3.1 节，中文用法用 S05 转载节选。",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ]
+    },
+    {
+      "change_id": "CH-R05",
+      "type": "revise",
+      "target_term_id": "T06",
+      "before": {
+        "term_id": "T06",
+        "zh": "孔径分布",
+        "en": "pore size distribution",
+        "definition": "各级孔径按数量或体积计算的分布。",
+        "usage_boundary": "气体吸附法。",
+        "aliases": [],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T06",
+        "zh": "孔径分布",
+        "en": "pore size distribution",
+        "definition": "各级孔径按数量或体积计算的分布。",
+        "usage_boundary": "气体吸附法适用于介孔/大孔范围；微孔需专用模型；不同模型得到的分布不可直接混比；国标方法为比较性而非绝对测量。",
+        "aliases": [],
+        "status": "collected"
+      },
+      "reason": "核对孔径分布：S03 的国标范围表述只说明方法适用性，S04 的词条给出中英对照定义；两者互补、不重复。",
+      "evidence_ids": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "change_id": "CH-R06",
+      "type": "revise",
+      "target_term_id": "T08",
+      "before": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "after": {
+        "term_id": "T08",
+        "zh": "回滞环",
+        "en": "hysteresis loop",
+        "definition": "吸附与脱附分支在一定的相对压力范围不重合、分离形成的环状曲线。",
+        "usage_boundary": "常见于 IV 型等温线；由毛细凝聚、孔网效应等引起；不等同于一般意义上的滞后现象。中文用法来源为转载节选（S05），概念定义以 IUPAC 2015（S01）为准。",
+        "aliases": [
+          "吸附回滞环"
+        ],
+        "status": "collected"
+      },
+      "reason": "处理同一论文不同入口并说明未取得全文的影响：S05 为网易号转载页，S06 是页面标注的原始发布入口；两者同一材料，仅以 S05 摘录计数，S06 不产生证据。中文用法来自转载节选，未取得原始全文；概念定义以 S01 的 IUPAC 原文为准。",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ]
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  }
+}

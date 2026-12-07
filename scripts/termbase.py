@@ -641,6 +641,11 @@ def write_outputs(out_dir: Path, case_id: str, mode: str, input_doc, terms, evid
             "evidence": len(evidence),
             "changes": len(changes),
         },
+        "terms": terms,
+        "pending": pending,
+        "sources": sources,
+        "evidence": evidence,
+        "changes": changes,
         "validation": validation,
     }
     summary_lines = [

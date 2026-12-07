@@ -182,7 +182,14 @@ def use_fallback(out: Path, case_id: str, mode: str, reason: str) -> bool:
     result["case_id"] = case_id
     result["mode"] = mode
     result["status"] = "ok"
-    result["fallback"] = {"used": True, "reason": reason, "source": "bundled C02 accumulated table"}
+    result["fallback"] = {"used": True, "reason": reason, "source": "bundled accumulated table"}
+    for key, name in (
+        ("terms", "terms.json"), ("pending", "pending.json"),
+        ("sources", "sources.json"), ("evidence", "evidence.json"),
+        ("changes", "changes.json"),
+    ):
+        document = json.loads((out / name).read_text(encoding="utf-8"))
+        result[key] = document.get(key) or document.get("terms") or []
     result_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     run_log_path = out / "run-log.json"
     if run_log_path.is_file():

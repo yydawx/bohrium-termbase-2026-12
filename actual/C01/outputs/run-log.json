@@ -1,15 +1,15 @@
 {
   "case_id": "C01",
   "mode": "audit",
-  "model": "Qoder agent (model name not exposed)",
+  "model": "dfmodel",
   "harness": "Qoder",
   "tools": [
     "python3 termbase.py run",
     "offline source pack"
   ],
   "network_used": false,
-  "started_at": "2026-12-07T02:11:45+08:00",
-  "finished_at": "2026-12-07T02:11:45+08:00",
+  "started_at": "2026-12-07T14:24:47+08:00",
+  "finished_at": "2026-12-07T14:24:47+08:00",
   "human_revisions": [],
   "known_limitations": [
     "仅在提供的离线材料范围内工作；未联网检索。",
