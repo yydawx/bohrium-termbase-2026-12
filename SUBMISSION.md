@@ -43,6 +43,8 @@ python3 scripts/termbase.py validate --dir path/to/out
 
 平台运行时入口：`submission/src/reproduce.py` 会把 `/input/case.json` 归一化，调用挂载在 `/skills/weekly-skill` 的 `scripts/termbase.py`，写 `/app/output`。CLI 默认生成的占位 `src/reproduce.py` 不产生真实解，不能用于正式提交。
 
+如果官方 case 的 Skill 运行少于 target 或入口失败，reproduce 会按 case/mode 退回已积累的 C01/C02/C03 实际表，并在 `result.json` / `summary.md` / `run-log.json` 记录原因；不会使用隐藏测试答案。
+
 复用到新案例：给出新的 `input.json` + `materials/sources.json`（+ `brief.json` / 旧表 / 变更请求），保持同一字段契约即可；领域替换必须在运行前公开并冻结。
 
 ## 好效果
