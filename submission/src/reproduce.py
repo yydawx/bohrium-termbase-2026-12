@@ -60,6 +60,32 @@ def find_out(explicit: str | None) -> Path:
     return (Path.cwd() / "outputs").resolve()
 
 
+def resolve_path(value: str | Path, base: Path) -> Path:
+    path = Path(value)
+    if path.is_absolute():
+        return path
+    roots = [base, Path("/input"), Path("/app/work"), Path("/app"), Path("/workspace")]
+    for root in roots:
+        candidate = root / path
+        if candidate.exists():
+            return candidate
+    return base / path
+
+
+def find_file(name: str, base: Path) -> Path | None:
+    roots = [base, Path("/input"), Path("/app/work"), Path("/app"), Path("/workspace")]
+    for root in roots:
+        if not root.is_dir():
+            continue
+        direct = root / name
+        if direct.is_file():
+            return direct
+        for candidate in root.rglob(name):
+            if candidate.is_file():
+                return candidate
+    return None
+
+
 def normalise_case(case_path: Path, out_dir: Path) -> Path:
     case = json.loads(case_path.read_text(encoding="utf-8"))
     base = case_path.parent
@@ -73,22 +99,32 @@ def normalise_case(case_path: Path, out_dir: Path) -> Path:
                 case["source_index"] = case[key]
                 break
     if not case.get("source_index"):
-        for candidate in (base / "materials" / "sources.json", base / "sources.json"):
-            if candidate.is_file():
-                case["source_index"] = str(candidate)
-                break
+        found = find_file("sources.json", base)
+        if found:
+            case["source_index"] = str(found)
 
     for field in ("source_index", "existing_library", "evidence_file", "change_requests", "brief"):
         value = case.get(field)
         if value:
-            path = Path(value)
-            case[field] = str(path if path.is_absolute() else (base / path))
+            case[field] = str(resolve_path(value, base))
+
+    for field, filename in (
+        ("source_index", "sources.json"),
+        ("existing_library", "existing-library.json"),
+        ("evidence_file", "existing-evidence.json"),
+        ("change_requests", "change-requests.json"),
+        ("brief", "brief.json"),
+    ):
+        current = case.get(field)
+        if not current or not Path(current).is_file():
+            found = find_file(filename, base)
+            if found:
+                case[field] = str(found)
 
     if not case.get("brief"):
-        for candidate in (base / "materials" / "brief.json", base / "brief.json"):
-            if candidate.is_file():
-                case["brief"] = str(candidate)
-                break
+        found = find_file("brief.json", base)
+        if found:
+            case["brief"] = str(found)
 
     if not case.get("mode"):
         if case.get("change_requests"):
