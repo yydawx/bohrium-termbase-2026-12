@@ -17,6 +17,7 @@
 | `resources/schema.json` | 输出字段与校验规则的可读 schema |
 | `templates/` | 七类输出的空模板 |
 | `examples/C02-mini/` | 两术语的最小示例（示意，不是官方答案） |
+| `submission/src/reproduce.py` | Harbor replay 真实入口：归一化 `/input/case.json` 并调用 Skill |
 | `actual/C01/` | 审计案例：旧表 + 证据 + 来源 + 输出 |
 | `actual/C02/` | 建表案例：6 个概念 + 来源 + 输出 |
 | `actual/C03/` | 维护案例：合并/修订/新增 + 输出（当前 7 术语库） |
